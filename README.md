@@ -1,4 +1,4 @@
-# REM Waste - QA Automation Demo
+# QA Automation Demo
 
 This is a demo full-stack app (React + Node.js) with automated UI and API tests for evaluation purposes.
 
